@@ -46,7 +46,7 @@ No framework, no build step. HTML pages fetch JSON out of `/data`; Python script
 | Size | 8.1 MB |
 | Licence | none declared |
 | Created | 2026-08-17 |
-| Last push | 2026-11-28 |
+| Last push | 2026-11-29 |
 | Visibility | public |
 | Language mix | JavaScript 53.5%, HTML 22.5%, CSS 14.5%, Python 9.5% |
 
