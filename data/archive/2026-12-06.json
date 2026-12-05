@@ -1,0 +1,503 @@
+{
+ "generated_at": "2026-12-05T21:05:45.318701+00:00",
+ "items": [
+  {
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-05T20:22:40+00:00",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+  },
+  {
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-05T19:52:40+00:00",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current…"
+  },
+  {
+   "title": "Your prompts should feel delusional",
+   "url": "https://www.youtube.com/watch?v=DkNUoPbqdQ4",
+   "source": "Theo",
+   "kind": "video",
+   "published": "2026-12-05T19:50:15+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/DkNUoPbqdQ4/hqdefault.jpg"
+  },
+  {
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-05T18:51:03+00:00",
+   "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
+  },
+  {
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-05T18:13:53+00:00",
+   "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics…"
+  },
+  {
+   "title": "Quantum Computer Bigger than the Observable Universe? - Computerphile",
+   "url": "https://www.youtube.com/shorts/wD6PIkC2mBg",
+   "source": "Computerphile",
+   "kind": "video",
+   "published": "2026-12-05T17:30:13+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/wD6PIkC2mBg/hqdefault.jpg"
+  },
+  {
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-05T17:22:31+00:00",
+   "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 556 # Comments: 457"
+  },
+  {
+   "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+   "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-05T17:09:04+00:00",
+   "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 135 # Comments: 25"
+  },
+  {
+   "title": "Jensen Huang does not recall",
+   "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-05T16:45:11+00:00",
+   "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony."
+  },
+  {
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-05T15:38:36+00:00",
+   "summary": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 218 # Comments: 74"
+  },
+  {
+   "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+   "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-05T14:34:08+00:00",
+   "summary": "Article URL: https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1 Comments URL: https://news.ycombinator.com/item?id=50773964 Points: 140 # Comments: 41"
+  },
+  {
+   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-05T14:09:12+00:00",
+   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots…"
+  },
+  {
+   "title": "Website where an animated cat generates your password",
+   "url": "https://www.catpassword.com",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-05T13:49:49+00:00",
+   "summary": "Article URL: https://www.catpassword.com Comments URL: https://news.ycombinator.com/item?id=50773516 Points: 197 # Comments: 67"
+  },
+  {
+   "title": "Why not rewrite ESLint in Rust?",
+   "url": "https://github.com/eslint/eslint/discussions/21626",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-05T13:19:55+00:00",
+   "summary": "Article URL: https://github.com/eslint/eslint/discussions/21626 Comments URL: https://news.ycombinator.com/item?id=50773224 Points: 179 # Comments: 179"
+  },
+  {
+   "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-05T09:00:00+00:00",
+   "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+  },
+  {
+   "title": "Quoting Lawrence Lessig",
+   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-05T06:14:18+00:00",
+   "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact…"
+  },
+  {
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-05T01:29:08+00:00",
+   "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+  },
+  {
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-05T00:14:47+00:00",
+   "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+  },
+  {
+   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-04T23:54:46+00:00",
+   "summary": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent ,…"
+  },
+  {
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-04T23:34:10+00:00",
+   "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide…"
+  },
+  {
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-04T22:09:09+00:00",
+   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption…"
+  },
+  {
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-04T22:07:35+00:00",
+   "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory."
+  },
+  {
+   "title": "Silicon Valley, is this your king?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-04T19:15:02+00:00",
+   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had…"
+  },
+  {
+   "title": "November sponsors-only newsletter",
+   "url": "https://simonwillison.net/2026/Dec/4/november/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-04T18:48:52+00:00",
+   "summary": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering…"
+  },
+  {
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-04T18:45:03+00:00",
+   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the…"
+  },
+  {
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-04T17:44:43+00:00",
+   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint…"
+  },
+  {
+   "title": "I tried Amazon's new open-weight model... can it beat China?",
+   "url": "https://www.youtube.com/watch?v=jB7dhzsucMs",
+   "source": "Fireship",
+   "kind": "video",
+   "published": "2026-12-04T16:48:06+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/jB7dhzsucMs/hqdefault.jpg"
+  },
+  {
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-04T16:00:00+00:00",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+  },
+  {
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-04T15:30:06+00:00"
+  },
+  {
+   "title": "AI Math Proofs, The Factorization Analogy- Computerphile",
+   "url": "https://www.youtube.com/shorts/lu3m3ROlnfE",
+   "source": "Computerphile",
+   "kind": "video",
+   "published": "2026-12-04T15:00:05+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/lu3m3ROlnfE/hqdefault.jpg"
+  },
+  {
+   "title": "The Math that Protects Your Data - Computerphile",
+   "url": "https://www.youtube.com/shorts/2EJh6l_JXss",
+   "source": "Computerphile",
+   "kind": "video",
+   "published": "2026-12-04T13:00:12+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/2EJh6l_JXss/hqdefault.jpg"
+  },
+  {
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-04T00:00:00+00:00",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+  },
+  {
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-04T00:00:00+00:00"
+  },
+  {
+   "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-03T23:59:21+00:00",
+   "summary": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many…"
+  },
+  {
+   "title": "Introducing mid-conversation instructions in the Gemini API",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source": "Google AI",
+   "kind": "news",
+   "published": "2026-12-03T18:00:00+00:00",
+   "summary": "Mid-conversation instruction and tool changes preview"
+  },
+  {
+   "title": "The latest AI news we announced in November 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "source": "Google AI",
+   "kind": "news",
+   "published": "2026-12-03T17:00:00+00:00",
+   "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates"
+  },
+  {
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-03T15:55:32+00:00"
+  },
+  {
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-03T14:00:00+00:00",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+  },
+  {
+   "title": "Rethinking governance for AI at scale",
+   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-03T14:00:00+00:00",
+   "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully…"
+  },
+  {
+   "title": "Building for two complementary modes of AI work",
+   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-03T14:00:00+00:00",
+   "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by…"
+  },
+  {
+   "title": "3 Gemini holiday trends — and prompts to try",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "source": "Google AI",
+   "kind": "news",
+   "published": "2026-12-03T14:00:00+00:00",
+   "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window…"
+  },
+  {
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-03T12:00:00+00:00",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+  },
+  {
+   "title": "Claude’s New Discovery Is Not What You Think",
+   "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+   "source": "Two Minute Papers",
+   "kind": "video",
+   "published": "2026-12-03T09:52:34+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/rQktQuQajV0/hqdefault.jpg"
+  },
+  {
+   "title": "Pillsbury is rethinking access to its collective legal knowledge",
+   "url": "https://openai.com/business/customer-stories/pillsbury",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-03T08:00:00+00:00",
+   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+  },
+  {
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-03T05:01:31+00:00"
+  },
+  {
+   "title": "Did AI just crack the 49 year old math that secures the internet?",
+   "url": "https://www.youtube.com/watch?v=_uakNjlJ718",
+   "source": "Fireship",
+   "kind": "video",
+   "published": "2026-12-02T19:53:19+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/_uakNjlJ718/hqdefault.jpg"
+  },
+  {
+   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-02T15:06:47+00:00"
+  },
+  {
+   "title": "DeepMind Just Showed Us What AI Was Made For",
+   "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+   "source": "Two Minute Papers",
+   "kind": "video",
+   "published": "2026-12-02T09:36:15+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/qDpU-JsDfz4/hqdefault.jpg"
+  },
+  {
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-02T00:00:00+00:00"
+  },
+  {
+   "title": "So about Antigravity...",
+   "url": "https://www.youtube.com/watch?v=jI25v3pp5aY",
+   "source": "Theo",
+   "kind": "video",
+   "published": "2026-12-01T21:22:13+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/jI25v3pp5aY/hqdefault.jpg"
+  },
+  {
+   "title": "Building the next cognitive network",
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-01T15:00:00+00:00",
+   "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and…"
+  },
+  {
+   "title": "Securing the enterprise with AI detection and response",
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-01T13:00:00+00:00",
+   "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the…"
+  },
+  {
+   "title": "Raising the stakes for enterprise networks with AI modernization",
+   "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-01T12:00:00+00:00",
+   "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load.…"
+  },
+  {
+   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-01T10:25:16+00:00",
+   "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of…"
+  },
+  {
+   "title": "The three fruits puzzle",
+   "url": "https://www.youtube.com/shorts/jDa0PE8k-5o",
+   "source": "3Blue1Brown",
+   "kind": "video",
+   "published": "2026-11-30T21:30:49+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg"
+  },
+  {
+   "title": "The biggest launch in gaming history has one major flaw...",
+   "url": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
+   "source": "Fireship",
+   "kind": "video",
+   "published": "2026-11-30T20:34:51+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/Me_NU5PI8Vk/hqdefault.jpg"
+  },
+  {
+   "title": "How agents are reshaping software engineering",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "source": "Google AI",
+   "kind": "news",
+   "published": "2026-11-30T17:00:00+00:00",
+   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt."
+  },
+  {
+   "title": "We're rolling out a new model training control for Search Services History.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "source": "Google AI",
+   "kind": "news",
+   "published": "2026-11-30T15:00:00+00:00",
+   "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours."
+  },
+  {
+   "title": "DeepMind’s New AI Just Changed The AI Race",
+   "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
+   "source": "Two Minute Papers",
+   "kind": "video",
+   "published": "2026-11-27T08:42:30+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/u6UYsl-KEoc/hqdefault.jpg"
+  },
+  {
+   "title": "Which One Should You Use: Fable 5.2 or Opus 5.5",
+   "url": "https://www.youtube.com/shorts/7XC1A1TXMok",
+   "source": "Theo",
+   "kind": "video",
+   "published": "2026-11-24T20:00:10+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/7XC1A1TXMok/hqdefault.jpg"
+  },
+  {
+   "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
+   "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
+   "source": "3Blue1Brown",
+   "kind": "video",
+   "published": "2026-11-22T02:02:12+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/zqzk43bSdDI/hqdefault.jpg"
+  },
+  {
+   "title": "Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story",
+   "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+   "source": "AI Explained",
+   "kind": "video",
+   "published": "2026-11-19T20:03:10+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/KGA7B_c_S4s/hqdefault.jpg"
+  },
+  {
+   "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
+   "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
+   "source": "3Blue1Brown",
+   "kind": "video",
+   "published": "2026-11-17T16:43:16+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/qbsb9DpdZ6s/hqdefault.jpg"
+  }
+ ]
+}
