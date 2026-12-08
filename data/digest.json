@@ -1,13 +1,331 @@
 {
- "generated_at": "2026-12-07T21:06:10.526218+00:00",
+ "generated_at": "2026-12-08T21:06:17.490268+00:00",
  "items": [
   {
-   "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+   "title": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-08T20:32:13+00:00",
+   "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing…"
+  },
+  {
+   "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+   "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
    "source": "The Verge AI",
    "kind": "news",
-   "published": "2026-12-07T20:41:43+00:00",
-   "summary": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new…"
+   "published": "2026-12-08T20:23:37+00:00",
+   "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated…"
+  },
+  {
+   "title": "Interesting fact: Nvidia took Enron’s place on the S&P 500",
+   "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-08T20:08:46+00:00",
+   "summary": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies."
+  },
+  {
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "url": "https://huggingface.co/blog/allenai/specter3",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-08T20:06:21+00:00"
+  },
+  {
+   "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+   "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-08T19:45:07+00:00",
+   "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+  },
+  {
+   "title": "Quoting Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-08T19:17:25+00:00",
+   "summary": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to…"
+  },
+  {
+   "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+   "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-08T18:21:20+00:00",
+   "summary": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift…"
+  },
+  {
+   "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
+   "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-08T18:04:02+00:00",
+   "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic."
+  },
+  {
+   "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
+   "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-08T18:00:00+00:00",
+   "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown"
+  },
+  {
+   "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+   "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-08T17:31:25+00:00",
+   "summary": "The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and…"
+  },
+  {
+   "title": "Canva’s new AI agent can design across its entire platform",
+   "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-08T17:26:06+00:00",
+   "summary": "Canva says it is upgrading its platform with a new AI agent that has a deeper understanding of its formats and tools, allowing it to create better designs more efficiently. The AI agent, called Cora, uses Canva's…"
+  },
+  {
+   "title": "Frank Miller, Comic Book Titan, Dies at 69",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-08T17:15:28+00:00",
+   "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 140 # Comments: 47"
+  },
+  {
+   "title": "Nano Banana 3",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-08T17:03:55+00:00",
+   "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 597 # Comments: 307"
+  },
+  {
+   "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-08T17:00:38+00:00",
+   "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States."
+  },
+  {
+   "title": "State of AI, 2026",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-08T17:00:16+00:00",
+   "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 176 # Comments: 65"
+  },
+  {
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-08T17:00:00+00:00",
+   "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the…"
+  },
+  {
+   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "source": "Google AI",
+   "kind": "news",
+   "published": "2026-12-08T17:00:00+00:00",
+   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new."
+  },
+  {
+   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "source": "Google AI",
+   "kind": "news",
+   "published": "2026-12-08T17:00:00+00:00",
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details."
+  },
+  {
+   "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+   "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-08T16:59:41+00:00",
+   "summary": "Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 378 # Comments: 180"
+  },
+  {
+   "title": "Life has seven secrets but I can only remember one at a time",
+   "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-08T16:36:12+00:00",
+   "summary": "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 102 # Comments: 22"
+  },
+  {
+   "title": "Updates to R2 Pricing in 2027",
+   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-08T15:11:58+00:00",
+   "summary": "Article URL: https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/ Comments URL: https://news.ycombinator.com/item?id=50809372 Points: 180 # Comments: 92"
+  },
+  {
+   "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+   "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+   "source": "Two Minute Papers",
+   "kind": "video",
+   "published": "2026-12-08T14:23:44+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/9cAkSBXcPUk/hqdefault.jpg"
+  },
+  {
+   "title": "The Verge’s 2026 in review",
+   "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-08T14:10:00+00:00",
+   "summary": "2026 was a year worth remembering, for better or worse. Over the next month, The Verge will once again be publishing our reporters’ reflections on the last 12 months of tech, political, and cultural trends. If you’ve…"
+  },
+  {
+   "title": "New York Times sues SpaceX over Grok copyright infringement",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-08T13:09:28+00:00",
+   "summary": "The New York Times is suing Elon Musk's SpaceX for copyright infringement, claiming the company unlawfully used its news articles to train and run its AI chatbot Grok. The lawsuit, filed in a San Francisco federal court…"
+  },
+  {
+   "title": "Local LLM Development is here?",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "source": "Hacker News · AI",
+   "kind": "news",
+   "published": "2026-12-08T11:43:29+00:00",
+   "summary": "Article URL: https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/ Comments URL: https://news.ycombinator.com/item?id=50806994 Points: 141 # Comments: 175"
+  },
+  {
+   "title": "GPT-6.2 Is Destroying Your Codebase",
+   "url": "https://www.youtube.com/watch?v=z2m8RI1upl4",
+   "source": "Theo",
+   "kind": "video",
+   "published": "2026-12-08T09:35:01+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/z2m8RI1upl4/hqdefault.jpg"
+  },
+  {
+   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-08T08:00:00+00:00",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak."
+  },
+  {
+   "title": "Millennium expands access to OpenAI models and expertise",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-08T05:00:00+00:00",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+  },
+  {
+   "title": "Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand Forecasting",
+   "url": "https://arxiv.org/abs/2612.07986",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-08T05:00:00+00:00",
+   "summary": "arXiv:2612.07986v1 Announce Type: new Abstract: Efficient management of electric vehicle charging station (EVCS) networks is essential to ensure grid stability and sustainable urban mobility. Accurate load forecasting…"
+  },
+  {
+   "title": "Robust Interpretable Learning via a Single Optimal Classification Tree Trained Across Bagged Samples",
+   "url": "https://arxiv.org/abs/2612.07988",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-08T05:00:00+00:00",
+   "summary": "arXiv:2612.07988v1 Announce Type: new Abstract: Decision trees are among the most interpretable classifiers, offering transparent reasoning that practitioners can explain. Classical methods such as CART construct trees…"
+  },
+  {
+   "title": "Adaptive Randomized Smoothing with Certified Robustness for Mitigating Tabular Adversarial Attacks",
+   "url": "https://arxiv.org/abs/2612.07991",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-08T05:00:00+00:00",
+   "summary": "arXiv:2612.07991v1 Announce Type: new Abstract: Deep learning models for tabular classification remain susceptible to adversarial perturbations: small, structured changes to input features that can induce incorrect…"
+  },
+  {
+   "title": "ZIGAT-MAE: A Context-Conditioned Zero-Inflated Graph Attention Network with Masked Autoencoders for Spatio-Temporal Urban Crime-Risk Forecasting",
+   "url": "https://arxiv.org/abs/2612.07993",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-08T05:00:00+00:00",
+   "summary": "arXiv:2612.07993v1 Announce Type: new Abstract: Predicting urban crime struggles with zero-inflated sparsity, rigid spatial grids, and heterogeneous data reliability. We introduce ZIGAT-MAE, a context-conditioned graph…"
+  },
+  {
+   "title": "Taming the Long Tail in Federated Crop Disease Diagnosis: Adaptive-Threshold Semi-Supervised Learning Under Extreme Non-IID Heterogeneity",
+   "url": "https://arxiv.org/abs/2612.07996",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-08T05:00:00+00:00",
+   "summary": "arXiv:2612.07996v1 Announce Type: new Abstract: Federated learning (FL) offers a privacy-preserving pathway to collaborative crop disease diagnosis across geographically distributed farms, yet real agricultural…"
+  },
+  {
+   "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+   "url": "https://arxiv.org/abs/2612.08011",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-08T05:00:00+00:00",
+   "summary": "arXiv:2612.08011v1 Announce Type: new Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these cases, while…"
+  },
+  {
+   "title": "State Tokens for Learning Agents: Steering Values After Training",
+   "url": "https://arxiv.org/abs/2612.08012",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-08T05:00:00+00:00",
+   "summary": "arXiv:2612.08012v1 Announce Type: new Abstract: State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE:…"
+  },
+  {
+   "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+   "url": "https://arxiv.org/abs/2612.08013",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-08T05:00:00+00:00",
+   "summary": "arXiv:2612.08013v1 Announce Type: new Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiable Information to…"
+  },
+  {
+   "title": "Answer Set Programs with Intensional Functions and Aggregates",
+   "url": "https://arxiv.org/abs/2612.08207",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-08T05:00:00+00:00",
+   "summary": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches. We use this framework…"
+  },
+  {
+   "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+   "url": "https://arxiv.org/abs/2612.08225",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-08T05:00:00+00:00",
+   "summary": "arXiv:2612.08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau and…"
+  },
+  {
+   "title": "Post-quantum SSH on the Hub",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-08T00:00:00+00:00"
+  },
+  {
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-07T23:57:32+00:00",
+   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem,…"
+  },
+  {
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-07T21:46:56+00:00",
+   "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for…"
   },
   {
    "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
@@ -18,28 +336,12 @@
    "thumbnail": "https://i2.ytimg.com/vi/ICptdNWO4S0/hqdefault.jpg"
   },
   {
-   "title": "Suno wants to redefine what counts as AI-generated music with new label",
-   "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-07T20:00:00+00:00",
-   "summary": "The new label doesn't indicate that there was no or minimal use of AI in the creation process."
-  },
-  {
    "title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
    "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
    "source": "Hacker News · AI",
    "kind": "news",
    "published": "2026-12-07T18:47:02+00:00",
-   "summary": "Article URL: https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/ Comments URL: https://news.ycombinator.com/item?id=50798847 Points: 100 # Comments: 66"
-  },
-  {
-   "title": "Thank You HN: Six Years of Mathematics",
-   "url": "https://news.ycombinator.com/item?id=50798828",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-07T18:46:09+00:00",
-   "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away…"
+   "summary": "Article URL: https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/ Comments URL: https://news.ycombinator.com/item?id=50798847 Points: 118 # Comments: 79"
   },
   {
    "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
@@ -58,54 +360,6 @@
    "summary": "Abstract intersecting boxes"
   },
   {
-   "title": "They are vibecoding in the field",
-   "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-07T17:00:54+00:00",
-   "summary": "Article URL: https://fig.blue/posts/they-are-vibecoding-in-the-field/ Comments URL: https://news.ycombinator.com/item?id=50797510 Points: 249 # Comments: 161"
-  },
-  {
-   "title": "GitHub needs collective moderation primitives",
-   "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-07T16:54:26+00:00",
-   "summary": "Article URL: https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives Comments URL: https://news.ycombinator.com/item?id=50797440 Points: 143 # Comments: 64"
-  },
-  {
-   "title": "Small acts of kindness matter more than you think (2023)",
-   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-07T16:44:34+00:00",
-   "summary": "Article URL: https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap Comments URL: https://news.ycombinator.com/item?id=50797321 Points: 141 # Comments: 83"
-  },
-  {
-   "title": "Little Snitch 7 is available",
-   "url": "https://www.obdev.at/products/littlesnitch/index.html",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-07T16:35:15+00:00",
-   "summary": "Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 187 # Comments: 107"
-  },
-  {
-   "title": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
-   "url": "https://arxiv.org/abs/2612.07426",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-07T16:26:54+00:00",
-   "summary": "Article URL: https://arxiv.org/abs/2612.07426 Comments URL: https://news.ycombinator.com/item?id=50797112 Points: 132 # Comments: 62"
-  },
-  {
-   "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
-   "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-07T15:47:33+00:00",
-   "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
-  },
-  {
    "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
    "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
    "source": "AI Explained",
@@ -114,36 +368,12 @@
    "thumbnail": "https://i4.ytimg.com/vi/S402tNrNeg4/hqdefault.jpg"
   },
   {
-   "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-   "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-   "source": "TechCrunch AI",
+   "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+   "url": "https://news.ycombinator.com/item?id=50796504",
+   "source": "Hacker News · AI",
    "kind": "news",
-   "published": "2026-12-07T14:09:15+00:00",
-   "summary": "Tesla said it is also dissolving its special committee that was formed to handle the merger."
-  },
-  {
-   "title": "Cohere updates its open source transcription model, launches a nano version",
-   "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-07T14:00:00+00:00",
-   "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation."
-  },
-  {
-   "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
-   "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-   "source": "The Verge AI",
-   "kind": "news",
-   "published": "2026-12-07T13:52:25+00:00",
-   "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots…"
-  },
-  {
-   "title": "QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety",
-   "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-07T13:00:00+00:00",
-   "summary": "QIZ Security is honing in on an omnipresent but often overlooked part of online security: encryption."
+   "published": "2026-12-07T15:39:06+00:00",
+   "summary": "Last month at work we had some sharing sessions where people talked about their AI workflows for different purposes. And I am increasingly of the opinion that AI skill is irrelevant, or doesn't really even exist. I…"
   },
   {
    "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
@@ -159,7 +389,15 @@
    "source": "Hacker News · AI",
    "kind": "news",
    "published": "2026-12-07T07:08:03+00:00",
-   "summary": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 227 # Comments:…"
+   "summary": "Article URL: https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html Comments URL: https://news.ycombinator.com/item?id=50792109 Points: 258 # Comments:…"
+  },
+  {
+   "title": "datasette-llm 0.3a0",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-07T07:03:41+00:00",
+   "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority.…"
   },
   {
    "title": "LLM UI Smells & How to Avoid Them",
@@ -170,99 +408,11 @@
    "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design…"
   },
   {
-   "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
-   "url": "https://arxiv.org/abs/2612.06323",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-07T05:00:00+00:00",
-   "summary": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events…"
-  },
-  {
-   "title": "How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram",
-   "url": "https://arxiv.org/abs/2612.06327",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-07T05:00:00+00:00",
-   "summary": "arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical…"
-  },
-  {
-   "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
-   "url": "https://arxiv.org/abs/2612.06334",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-07T05:00:00+00:00",
-   "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and…"
-  },
-  {
-   "title": "OwnPI: Your Own Principal Investigator",
-   "url": "https://arxiv.org/abs/2612.06341",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-07T05:00:00+00:00",
-   "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we…"
-  },
-  {
-   "title": "Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages",
-   "url": "https://arxiv.org/abs/2612.06345",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-07T05:00:00+00:00",
-   "summary": "arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a…"
-  },
-  {
-   "title": "Mixture-of-Chains: Learning Causal Graphs from Human Knowledge",
-   "url": "https://arxiv.org/abs/2612.06328",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-07T05:00:00+00:00",
-   "summary": "arXiv:2612.06328v1 Announce Type: new Abstract: Human causal knowledge offers a valuable yet underexplored source of structural information for causal discovery. However, eliciting and using such knowledge can be…"
-  },
-  {
-   "title": "Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants",
-   "url": "https://arxiv.org/abs/2612.06329",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-07T05:00:00+00:00",
-   "summary": "arXiv:2612.06329v1 Announce Type: new Abstract: AutoLogi grades open-ended logic-puzzle answers with a program verifier for each puzzle. While using the English test set in our own experiments, we found answers that the…"
-  },
-  {
-   "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
-   "url": "https://arxiv.org/abs/2612.06330",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-07T05:00:00+00:00",
-   "summary": "arXiv:2612.06330v1 Announce Type: new Abstract: Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax…"
-  },
-  {
-   "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
-   "url": "https://arxiv.org/abs/2612.06331",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-07T05:00:00+00:00",
-   "summary": "arXiv:2612.06331v1 Announce Type: new Abstract: Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default…"
-  },
-  {
-   "title": "CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding",
-   "url": "https://arxiv.org/abs/2612.06332",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-07T05:00:00+00:00",
-   "summary": "arXiv:2612.06332v1 Announce Type: new Abstract: Autoregressive large language model decoding advances one token per target-model step, leaving little parallel work within each request. Speculative decoding improves…"
-  },
-  {
    "title": "Harness Adapters for All, Now!",
    "url": "https://huggingface.co/blog/harness-adapters-for-all",
    "source": "Hugging Face",
    "kind": "news",
    "published": "2026-12-07T00:00:00+00:00"
-  },
-  {
-   "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-   "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-06T21:42:49+00:00",
-   "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
   },
   {
    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
@@ -278,47 +428,7 @@
    "source": "Hacker News · AI",
    "kind": "news",
    "published": "2026-12-06T20:59:31+00:00",
-   "summary": "Article URL: https://studybolt.ai/ Comments URL: https://news.ycombinator.com/item?id=50787683 Points: 103 # Comments: 0"
-  },
-  {
-   "title": "NSA weighing restrictions on AI-powered cryptography work",
-   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-   "source": "Hacker News · AI",
-   "kind": "news",
-   "published": "2026-12-06T20:29:13+00:00",
-   "summary": "Article URL: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/ Comments URL: https://news.ycombinator.com/item?id=50787397 Points: 469 # Comments: 483"
-  },
-  {
-   "title": "Learnings from running an LLM honeypot network",
-   "url": "https://vectoral.com/blog/llm-honeypot-network",
-   "source": "Hacker News · AI",
-   "kind": "news",
-   "published": "2026-12-06T20:02:17+00:00",
-   "summary": "Article URL: https://vectoral.com/blog/llm-honeypot-network Comments URL: https://news.ycombinator.com/item?id=50787125 Points: 115 # Comments: 21"
-  },
-  {
-   "title": "Apple could build an App Store for AI agents",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-   "source": "The Verge AI",
-   "kind": "news",
-   "published": "2026-12-06T19:11:59+00:00",
-   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of…"
-  },
-  {
-   "title": "YouTube is demonetizing AI music",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-   "source": "The Verge AI",
-   "kind": "news",
-   "published": "2026-12-06T16:21:15+00:00",
-   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty…"
-  },
-  {
-   "title": "LLM UI smells and how to avoid them",
-   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-   "source": "Hacker News · AI",
-   "kind": "news",
-   "published": "2026-12-06T13:36:11+00:00",
-   "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 1075 # Comments: 346"
+   "summary": "Article URL: https://studybolt.ai/ Comments URL: https://news.ycombinator.com/item?id=50787683 Points: 106 # Comments: 0"
   },
   {
    "title": "The End of \"Set & Forget\" Security - Computerphile",
@@ -329,52 +439,12 @@
    "thumbnail": "https://i4.ytimg.com/vi/7ho6vc1HCuE/hqdefault.jpg"
   },
   {
-   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-   "source": "Simon Willison",
-   "kind": "news",
-   "published": "2026-12-05T23:57:34+00:00",
-   "summary": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite…"
-  },
-  {
-   "title": "datasette-llm 0.2a0",
-   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-   "source": "Simon Willison",
-   "kind": "news",
-   "published": "2026-12-05T23:12:52+00:00",
-   "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the…"
-  },
-  {
-   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-   "source": "The Verge AI",
-   "kind": "news",
-   "published": "2026-12-05T22:49:05+00:00",
-   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram,…"
-  },
-  {
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "source": "The Verge AI",
-   "kind": "news",
-   "published": "2026-12-05T19:52:40+00:00",
-   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current…"
-  },
-  {
    "title": "Your prompts should feel delusional",
    "url": "https://www.youtube.com/watch?v=DkNUoPbqdQ4",
    "source": "Theo",
    "kind": "video",
    "published": "2026-12-05T19:50:15+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/DkNUoPbqdQ4/hqdefault.jpg"
-  },
-  {
-   "title": "Quoting Joint statement from OpenAI and Anthropic",
-   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-   "source": "Simon Willison",
-   "kind": "news",
-   "published": "2026-12-05T18:13:53+00:00",
-   "summary": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics…"
   },
   {
    "title": "Quantum Computer Bigger than the Observable Universe? - Computerphile",
@@ -391,14 +461,6 @@
    "kind": "news",
    "published": "2026-12-05T09:00:00+00:00",
    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
-  },
-  {
-   "title": "Quoting Lawrence Lessig",
-   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-   "source": "Simon Willison",
-   "kind": "news",
-   "published": "2026-12-05T06:14:18+00:00",
-   "summary": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact…"
   },
   {
    "title": "I tried Amazon's new open-weight model... can it beat China?",
@@ -432,19 +494,19 @@
    "thumbnail": "https://i1.ytimg.com/vi/lu3m3ROlnfE/hqdefault.jpg"
   },
   {
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "url": "https://huggingface.co/blog/qwen4",
-   "source": "Hugging Face",
-   "kind": "news",
-   "published": "2026-12-04T00:00:00+00:00"
-  },
-  {
    "title": "Sierra completes 3 months of work in 2 days with Codex",
    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
    "source": "OpenAI",
    "kind": "news",
    "published": "2026-12-04T00:00:00+00:00",
    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+  },
+  {
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "url": "https://huggingface.co/blog/qwen4",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-04T00:00:00+00:00"
   },
   {
    "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -463,11 +525,12 @@
    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates"
   },
   {
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "url": "https://huggingface.co/blog/allenai/molmo3",
-   "source": "Hugging Face",
+   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "source": "OpenAI",
    "kind": "news",
-   "published": "2026-12-03T15:55:32+00:00"
+   "published": "2026-12-03T14:00:00+00:00",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
   },
   {
    "title": "Rethinking governance for AI at scale",
@@ -486,14 +549,6 @@
    "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by…"
   },
   {
-   "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-   "url": "https://openai.com/business/customer-stories/intuit",
-   "source": "OpenAI",
-   "kind": "news",
-   "published": "2026-12-03T14:00:00+00:00",
-   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
-  },
-  {
    "title": "3 Gemini holiday trends — and prompts to try",
    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
    "source": "Google AI",
@@ -502,28 +557,12 @@
    "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window…"
   },
   {
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "source": "OpenAI",
-   "kind": "news",
-   "published": "2026-12-03T12:00:00+00:00",
-   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
-  },
-  {
    "title": "Claude’s New Discovery Is Not What You Think",
    "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
    "source": "Two Minute Papers",
    "kind": "video",
    "published": "2026-12-03T09:52:34+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/rQktQuQajV0/hqdefault.jpg"
-  },
-  {
-   "title": "Pillsbury is rethinking access to its collective legal knowledge",
-   "url": "https://openai.com/business/customer-stories/pillsbury",
-   "source": "OpenAI",
-   "kind": "news",
-   "published": "2026-12-03T08:00:00+00:00",
-   "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
   },
   {
    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
@@ -539,13 +578,6 @@
    "kind": "video",
    "published": "2026-12-02T19:53:19+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/_uakNjlJ718/hqdefault.jpg"
-  },
-  {
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "source": "Hugging Face",
-   "kind": "news",
-   "published": "2026-12-02T15:06:47+00:00"
   },
   {
    "title": "DeepMind Just Showed Us What AI Was Made For",
@@ -564,44 +596,12 @@
    "thumbnail": "https://i3.ytimg.com/vi/jI25v3pp5aY/hqdefault.jpg"
   },
   {
-   "title": "Building the next cognitive network",
-   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-   "source": "MIT Tech Review",
-   "kind": "news",
-   "published": "2026-12-01T15:00:00+00:00",
-   "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and…"
-  },
-  {
-   "title": "Securing the enterprise with AI detection and response",
-   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-   "source": "MIT Tech Review",
-   "kind": "news",
-   "published": "2026-12-01T13:00:00+00:00",
-   "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the…"
-  },
-  {
    "title": "The three fruits puzzle",
    "url": "https://www.youtube.com/shorts/jDa0PE8k-5o",
    "source": "3Blue1Brown",
    "kind": "video",
    "published": "2026-11-30T21:30:49+00:00",
    "thumbnail": "https://i3.ytimg.com/vi/jDa0PE8k-5o/hqdefault.jpg"
-  },
-  {
-   "title": "DeepMind’s New AI Just Changed The AI Race",
-   "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
-   "source": "Two Minute Papers",
-   "kind": "video",
-   "published": "2026-11-27T08:42:30+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/u6UYsl-KEoc/hqdefault.jpg"
-  },
-  {
-   "title": "Which One Should You Use: Fable 5.2 or Opus 5.5",
-   "url": "https://www.youtube.com/shorts/7XC1A1TXMok",
-   "source": "Theo",
-   "kind": "video",
-   "published": "2026-11-24T20:00:10+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/7XC1A1TXMok/hqdefault.jpg"
   },
   {
    "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
@@ -618,14 +618,6 @@
    "kind": "video",
    "published": "2026-11-19T20:03:10+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/KGA7B_c_S4s/hqdefault.jpg"
-  },
-  {
-   "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
-   "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
-   "source": "3Blue1Brown",
-   "kind": "video",
-   "published": "2026-11-17T16:43:16+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/qbsb9DpdZ6s/hqdefault.jpg"
   }
  ]
 }
