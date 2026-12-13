@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-12T21:06:16.551628+00:00",
+ "generated_at": "2026-12-13T21:06:18.076436+00:00",
  "items": [
+  {
+   "title": "Claude users’ biggest request is AI safety",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-13T19:33:17+00:00",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+  },
+  {
+   "title": "AI is writing the equivalent of the public internet every 15 days",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-13T19:06:06+00:00",
+   "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 159 # Comments: 136"
+  },
+  {
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-13T16:00:00+00:00",
+   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+  },
+  {
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-13T15:00:00+00:00",
+   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+  },
+  {
+   "title": "First steps on a new server",
+   "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-13T14:28:14+00:00",
+   "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 280 # Comments: 143"
+  },
+  {
+   "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-13T14:26:20+00:00",
+   "summary": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 190 # Comments: 32"
+  },
+  {
+   "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+   "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-13T14:14:38+00:00",
+   "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 243 # Comments: 114"
+  },
+  {
+   "title": "Why 'Low Privilege' Access is still Dangerous - Computerphile",
+   "url": "https://www.youtube.com/shorts/aFuxCaSKZKo",
+   "source": "Computerphile",
+   "kind": "video",
+   "published": "2026-12-13T14:00:01+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/aFuxCaSKZKo/hqdefault.jpg"
+  },
+  {
+   "title": "Apple's password reset is offline with error 503",
+   "url": "https://iforgot.apple.com/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-13T12:37:27+00:00",
+   "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 344 # Comments: 193"
+  },
+  {
+   "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+   "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-13T11:30:43+00:00",
+   "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 206 # Comments: 98"
+  },
+  {
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-12T23:54:53+00:00",
+   "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with…"
+  },
+  {
+   "title": "datasette-auth-atproto 0.1",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-12T23:35:39+00:00",
+   "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT…"
+  },
   {
    "title": "Google may have paused its work with data labeling startup Mercor",
    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
@@ -18,28 +114,12 @@
    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security…"
   },
   {
-   "title": "The abc conjecture [pdf]",
-   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-12T18:11:14+00:00",
-   "summary": "Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 339 # Comments: 330"
-  },
-  {
    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
    "source": "TechCrunch AI",
    "kind": "news",
    "published": "2026-12-12T18:00:00+00:00",
    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
-  },
-  {
-   "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-   "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-12T17:42:47+00:00",
-   "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 163 # Comments: 28"
   },
   {
    "title": "OpenAI reportedly sees major revenue slowdown",
@@ -58,108 +138,12 @@
    "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI…"
   },
   {
-   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-   "url": "https://github.com/McFredward/TableTop-Beamer",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-12T17:02:50+00:00",
-   "summary": "Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 168 # Comments: 31"
-  },
-  {
-   "title": "Where we live, and where we don't",
-   "url": "https://wherewelive.bogachev.fr/",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-12T15:10:30+00:00",
-   "summary": "Article URL: https://wherewelive.bogachev.fr/ Comments URL: https://news.ycombinator.com/item?id=50866224 Points: 123 # Comments: 51"
-  },
-  {
    "title": "SQL Injection... but for the WHOLE Server? - Computerphile",
    "url": "https://www.youtube.com/shorts/4PvhuZ7l758",
    "source": "Computerphile",
    "kind": "video",
    "published": "2026-12-12T14:00:20+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/4PvhuZ7l758/hqdefault.jpg"
-  },
-  {
-   "title": "Show HN: Building a peer to peer \"internet\"",
-   "url": "https://github.com/plainprince/pwb",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-12T10:35:10+00:00",
-   "summary": "Article URL: https://github.com/plainprince/pwb Comments URL: https://news.ycombinator.com/item?id=50864434 Points: 176 # Comments: 104"
-  },
-  {
-   "title": "Apple Store subscription trial sign-ups",
-   "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-12T10:14:16+00:00",
-   "summary": "Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 452 # Comments: 262"
-  },
-  {
-   "title": "Search smuggling: AI rigs its research to prove its point",
-   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "source": "Hacker News · AI",
-   "kind": "news",
-   "published": "2026-12-12T06:09:21+00:00",
-   "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 632 # Comments: 184"
-  },
-  {
-   "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
-   "url": "https://arxiv.org/abs/2612.15599",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-12T05:00:00+00:00",
-   "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates…"
-  },
-  {
-   "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
-   "url": "https://arxiv.org/abs/2612.15625",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-12T05:00:00+00:00",
-   "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending…"
-  },
-  {
-   "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-   "url": "https://arxiv.org/abs/2612.15631",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-12T05:00:00+00:00",
-   "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations,…"
-  },
-  {
-   "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
-   "url": "https://arxiv.org/abs/2612.15677",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-12T05:00:00+00:00",
-   "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions.…"
-  },
-  {
-   "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
-   "url": "https://arxiv.org/abs/2612.15697",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-12T05:00:00+00:00",
-   "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel…"
-  },
-  {
-   "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-   "url": "https://eraofai.org/",
-   "source": "Hacker News · AI",
-   "kind": "news",
-   "published": "2026-12-12T01:34:36+00:00",
-   "summary": "Article URL: https://eraofai.org/ Comments URL: https://news.ycombinator.com/item?id=50861666 Points: 95 # Comments: 38"
-  },
-  {
-   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-12T00:11:21+00:00",
-   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
   },
   {
    "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
@@ -176,14 +160,6 @@
    "kind": "news",
    "published": "2026-12-11T23:13:05+00:00",
    "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking…"
-  },
-  {
-   "title": "AI is about to bestow income inequality we've never seen before",
-   "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-   "source": "Hacker News · AI",
-   "kind": "news",
-   "published": "2026-12-11T22:36:40+00:00",
-   "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy Comments URL: https://news.ycombinator.com/item?id=50860283 Points: 66 # Comments: 39"
   },
   {
    "title": "GPT-6.3 Astra",
@@ -218,14 +194,6 @@
    "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into…"
   },
   {
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-11T20:57:05+00:00",
-   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
-  },
-  {
    "title": "holy sh*t, they're back",
    "url": "https://www.youtube.com/watch?v=yvVo3eq0UKE",
    "source": "Theo",
@@ -258,30 +226,6 @@
    "thumbnail": "https://i3.ytimg.com/vi/JQ9DVTD6fGw/hqdefault.jpg"
   },
   {
-   "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-   "url": "https://arxiv.org/abs/2509.24372",
-   "source": "Hacker News · AI",
-   "kind": "news",
-   "published": "2026-12-11T17:12:56+00:00",
-   "summary": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 222 # Comments: 42"
-  },
-  {
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-11T16:10:27+00:00",
-   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
-  },
-  {
-   "title": "Ask HN: Technical books for learning AI?",
-   "url": "https://news.ycombinator.com/item?id=50854831",
-   "source": "Hacker News · AI",
-   "kind": "news",
-   "published": "2026-12-11T15:57:15+00:00",
-   "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments…"
-  },
-  {
    "title": "16 ants on a circle",
    "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
    "source": "3Blue1Brown",
@@ -304,14 +248,6 @@
    "kind": "video",
    "published": "2026-12-11T13:00:14+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/-mv11Y4VGIU/hqdefault.jpg"
-  },
-  {
-   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-   "url": "https://www.anthropic.com/news/risk-report-updates",
-   "source": "Hacker News · AI",
-   "kind": "news",
-   "published": "2026-12-11T09:13:04+00:00",
-   "summary": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 125 # Comments: 110"
   },
   {
    "title": "Unpatched critical vulnerabilities in orjson",
@@ -342,30 +278,6 @@
    "kind": "news",
    "published": "2026-12-11T00:00:00+00:00",
    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
-  },
-  {
-   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-   "source": "Simon Willison",
-   "kind": "news",
-   "published": "2026-12-10T23:29:13+00:00",
-   "summary": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for…"
-  },
-  {
-   "title": "sqlite-utils 4.3",
-   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-   "source": "Simon Willison",
-   "kind": "news",
-   "published": "2026-12-10T23:17:18+00:00",
-   "summary": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using…"
-  },
-  {
-   "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
-   "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc",
-   "source": "Computerphile",
-   "kind": "video",
-   "published": "2026-12-10T19:59:25+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/Id6T3Bv5BKc/hqdefault.jpg"
   },
   {
    "title": "Unfathomable intricacy arising from simple expressions",
