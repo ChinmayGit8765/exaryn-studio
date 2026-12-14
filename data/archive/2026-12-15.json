@@ -1,0 +1,583 @@
+{
+ "generated_at": "2026-12-14T21:07:48.265680+00:00",
+ "items": [
+  {
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-14T20:44:15+00:00",
+   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of…"
+  },
+  {
+   "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+   "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-14T20:41:52+00:00",
+   "summary": "Perplexity's pivot to enterprise AI is working."
+  },
+  {
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-14T20:00:00+00:00",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story."
+  },
+  {
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-14T19:38:11+00:00",
+   "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly."
+  },
+  {
+   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-14T19:34:24+00:00",
+   "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface…"
+  },
+  {
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-14T19:32:28+00:00",
+   "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices."
+  },
+  {
+   "title": "Skydive",
+   "url": "https://openai.com/index/meet-skydive/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T19:02:44+00:00",
+   "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 518 # Comments: 458"
+  },
+  {
+   "title": "Apple’s iOS 27.3 update expands Siri AI",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-14T18:32:19+00:00",
+   "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its…"
+  },
+  {
+   "title": "Permission received from Arm to keep running this site",
+   "url": "https://arm.jonpalmisc.com/?date=20261214",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T18:28:49+00:00",
+   "summary": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 455 # Comments: 63"
+  },
+  {
+   "title": "Apple is delaying Siri Recap and Live Rewind",
+   "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-14T18:24:00+00:00",
+   "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live…"
+  },
+  {
+   "title": "No home",
+   "url": "https://ethanmarcotte.com/wrote/no-home/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T18:15:13+00:00",
+   "summary": "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 141 # Comments: 54"
+  },
+  {
+   "title": "The AI clone economy",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-14T18:07:49+00:00",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a…"
+  },
+  {
+   "title": "I cut GTA Online loading times by 70% (2021)",
+   "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T18:00:33+00:00",
+   "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 138 # Comments: 43"
+  },
+  {
+   "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+   "url": "https://www.youtube.com/watch?v=kQf7sUyjQ_o",
+   "source": "Fireship",
+   "kind": "video",
+   "published": "2026-12-14T17:44:23+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/kQf7sUyjQ_o/hqdefault.jpg"
+  },
+  {
+   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-14T17:37:01+00:00",
+   "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO…"
+  },
+  {
+   "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+   "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T17:30:31+00:00",
+   "summary": "Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 146 # Comments: 16"
+  },
+  {
+   "title": "Gemini Agent",
+   "url": "https://gemini.google/overview/agent/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-14T17:12:31+00:00",
+   "summary": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 240 # Comments: 127"
+  },
+  {
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-14T17:00:00+00:00",
+   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea."
+  },
+  {
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-14T16:49:08+00:00",
+   "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the…"
+  },
+  {
+   "title": "Memory Safe Languages are NOT a Silver Bullet - Computerphile",
+   "url": "https://www.youtube.com/shorts/5zKxTSua1Ag",
+   "source": "Computerphile",
+   "kind": "video",
+   "published": "2026-12-14T11:30:11+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/5zKxTSua1Ag/hqdefault.jpg"
+  },
+  {
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-14T10:00:00+00:00",
+   "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach:…"
+  },
+  {
+   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+   "source": "Two Minute Papers",
+   "kind": "video",
+   "published": "2026-12-14T08:23:10+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg"
+  },
+  {
+   "title": "GLSense: Continual WiFi Sensing under Activity and Domain Changes",
+   "url": "https://arxiv.org/abs/2612.17504",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17504v1 Announce Type: new Abstract: WiFi sensing has emerged as an important sensing technology with broad applications in real-world scenarios. Practical deployments require models to adapt to intertwined…"
+  },
+  {
+   "title": "Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy",
+   "url": "https://arxiv.org/abs/2612.17505",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17505v1 Announce Type: new Abstract: Designing a neural network involves training many candidates to find the one that performs best, which is time-consuming and computationally expensive. We ask whether a…"
+  },
+  {
+   "title": "Physics-Based Machine Learning: Lecture Notes",
+   "url": "https://arxiv.org/abs/2612.17513",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17513v1 Announce Type: new Abstract: These notes accompany a graduate engineering course on physics-based machine learning. They develop physics-informed neural networks (PINNs) and neural operators from a…"
+  },
+  {
+   "title": "Geometry-Agnostic Atom Segmentation with Blob-Net",
+   "url": "https://arxiv.org/abs/2612.17515",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17515v1 Announce Type: new Abstract: Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials. Deep learning…"
+  },
+  {
+   "title": "Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study",
+   "url": "https://arxiv.org/abs/2612.17564",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17564v1 Announce Type: new Abstract: Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity. Whether…"
+  },
+  {
+   "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+   "url": "https://arxiv.org/abs/2612.17398",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended…"
+  },
+  {
+   "title": "LLMs as Automated Trading Strategy Generators",
+   "url": "https://arxiv.org/abs/2612.17405",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM…"
+  },
+  {
+   "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+   "url": "https://arxiv.org/abs/2612.17422",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can…"
+  },
+  {
+   "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+   "url": "https://arxiv.org/abs/2612.17425",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary…"
+  },
+  {
+   "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+   "url": "https://arxiv.org/abs/2612.17446",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater…"
+  },
+  {
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-14T00:00:00+00:00",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production."
+  },
+  {
+   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-13T23:45:15+00:00",
+   "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web…"
+  },
+  {
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-13T22:16:51+00:00",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.…"
+  },
+  {
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-13T21:51:05+00:00",
+   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+  },
+  {
+   "title": "Claude users’ biggest request is AI safety",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-13T19:33:17+00:00",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+  },
+  {
+   "title": "Why 'Low Privilege' Access is still Dangerous - Computerphile",
+   "url": "https://www.youtube.com/shorts/aFuxCaSKZKo",
+   "source": "Computerphile",
+   "kind": "video",
+   "published": "2026-12-13T14:00:01+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/aFuxCaSKZKo/hqdefault.jpg"
+  },
+  {
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-12T23:54:53+00:00",
+   "summary": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with…"
+  },
+  {
+   "title": "datasette-auth-atproto 0.1",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-12T23:35:39+00:00",
+   "summary": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT…"
+  },
+  {
+   "title": "SQL Injection... but for the WHOLE Server? - Computerphile",
+   "url": "https://www.youtube.com/shorts/4PvhuZ7l758",
+   "source": "Computerphile",
+   "kind": "video",
+   "published": "2026-12-12T14:00:20+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/4PvhuZ7l758/hqdefault.jpg"
+  },
+  {
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-11T23:52:35+00:00",
+   "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in…"
+  },
+  {
+   "title": "GPT-6.3 Astra",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-11T22:30:41+00:00",
+   "summary": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4…"
+  },
+  {
+   "title": "holy sh*t, they're back",
+   "url": "https://www.youtube.com/watch?v=yvVo3eq0UKE",
+   "source": "Theo",
+   "kind": "video",
+   "published": "2026-12-11T19:21:30+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/yvVo3eq0UKE/hqdefault.jpg"
+  },
+  {
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-11T19:00:00+00:00",
+   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+  },
+  {
+   "title": "Why dim software factories are the way forward",
+   "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-11T18:23:07+00:00",
+   "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a…"
+  },
+  {
+   "title": "The company that guards your secrets just lost its own...",
+   "url": "https://www.youtube.com/watch?v=JQ9DVTD6fGw",
+   "source": "Fireship",
+   "kind": "video",
+   "published": "2026-12-11T18:08:20+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/JQ9DVTD6fGw/hqdefault.jpg"
+  },
+  {
+   "title": "16 ants on a circle",
+   "url": "https://www.youtube.com/shorts/FRxrnyYaNuc",
+   "source": "3Blue1Brown",
+   "kind": "video",
+   "published": "2026-12-11T14:39:45+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/FRxrnyYaNuc/hqdefault.jpg"
+  },
+  {
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-11T00:00:00+00:00"
+  },
+  {
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-11T00:00:00+00:00"
+  },
+  {
+   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-11T00:00:00+00:00",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+  },
+  {
+   "title": "Unfathomable intricacy arising from simple expressions",
+   "url": "https://www.youtube.com/shorts/PjoqI7yKpec",
+   "source": "3Blue1Brown",
+   "kind": "video",
+   "published": "2026-12-10T19:22:53+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/PjoqI7yKpec/hqdefault.jpg"
+  },
+  {
+   "title": "The Open Data Behind Nemotron Models",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-10T19:15:09+00:00"
+  },
+  {
+   "title": "Google Fixed Your Antigravity Sub (Kinda)",
+   "url": "https://www.youtube.com/watch?v=2cVnzx6ztJo",
+   "source": "Theo",
+   "kind": "video",
+   "published": "2026-12-10T17:30:39+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/2cVnzx6ztJo/hqdefault.jpg"
+  },
+  {
+   "title": "New updates to SynthID Detector",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "source": "Google AI",
+   "kind": "news",
+   "published": "2026-12-10T17:00:00+00:00",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new."
+  },
+  {
+   "title": "Playground is expanding to more countries and languages around the world.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "source": "Google AI",
+   "kind": "news",
+   "published": "2026-12-10T17:00:00+00:00",
+   "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new."
+  },
+  {
+   "title": "Search Live adds new visual responses for your voice conversations.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "source": "Google AI",
+   "kind": "news",
+   "published": "2026-12-10T17:00:00+00:00",
+   "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details."
+  },
+  {
+   "title": "Our work with the Farm Bureau to support U.S. farmers",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "source": "Google AI",
+   "kind": "news",
+   "published": "2026-12-10T16:00:00+00:00",
+   "summary": "A barn in a grass field"
+  },
+  {
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-10T15:05:52+00:00"
+  },
+  {
+   "title": "Investing in San Francisco",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-10T15:00:00+00:00",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground."
+  },
+  {
+   "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+   "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+   "source": "Two Minute Papers",
+   "kind": "video",
+   "published": "2026-12-10T09:22:15+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/BsfkD3cw1fU/hqdefault.jpg"
+  },
+  {
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-10T09:18:08+00:00"
+  },
+  {
+   "title": "Phonon TTS now speaks 15 languages",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-10T00:00:00+00:00"
+  },
+  {
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source": "Google AI",
+   "kind": "news",
+   "published": "2026-12-09T22:30:00+00:00",
+   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode,…"
+  },
+  {
+   "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+   "url": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+   "source": "Fireship",
+   "kind": "video",
+   "published": "2026-12-09T22:22:11+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/UiZvk0CbId4/hqdefault.jpg"
+  },
+  {
+   "title": "We’re co-designing an AI research assistant for policymakers.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "source": "Google AI",
+   "kind": "news",
+   "published": "2026-12-09T17:00:00+00:00",
+   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details."
+  },
+  {
+   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-09T14:54:05+00:00",
+   "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following…"
+  },
+  {
+   "title": "Fraud prevention as a catalyst for growth",
+   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-09T14:22:13+00:00",
+   "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale,…"
+  },
+  {
+   "title": "I think I'm addicted to Neon",
+   "url": "https://www.youtube.com/watch?v=fpjDwg-1ATA",
+   "source": "Theo",
+   "kind": "video",
+   "published": "2026-12-09T13:00:35+00:00",
+   "thumbnail": "https://i3.ytimg.com/vi/fpjDwg-1ATA/hqdefault.jpg"
+  },
+  {
+   "title": "The music of 3blue1brown",
+   "url": "https://www.youtube.com/shorts/tJM1wvycAXg",
+   "source": "3Blue1Brown",
+   "kind": "video",
+   "published": "2026-12-08T22:26:15+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/tJM1wvycAXg/hqdefault.jpg"
+  },
+  {
+   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-08T17:00:00+00:00",
+   "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the…"
+  },
+  {
+   "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+   "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+   "source": "Two Minute Papers",
+   "kind": "video",
+   "published": "2026-12-08T14:23:44+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/9cAkSBXcPUk/hqdefault.jpg"
+  },
+  {
+   "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+   "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+   "source": "AI Explained",
+   "kind": "video",
+   "published": "2026-12-07T15:40:40+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/S402tNrNeg4/hqdefault.jpg"
+  }
+ ]
+}
