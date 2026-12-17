@@ -3,7 +3,7 @@ title: relay
 type: repo
 tags: [repo, public]
 language: C#
-pushed: 2026-12-16
+pushed: 2026-12-17
 generated: true
 ---
 
@@ -14,7 +14,7 @@ generated: true
 
 *A Path of Exile–style Windows desktop widget that shows which Claude Code or Codex session needs you, and jumps to it in one click.*
 
-> **A desktop widget for people who run five AI coding agents at once and keep losing track of them.**
+> [Download](https://github.com/ChinmayGit8765/relay/releases/latest) &nbsp;·&nbsp; [Reels Workflow](#scroll-reels-let-relay-hold-the-watch) &nbsp;·&nbsp; [Multi-Terminal Teleport](#drowning-in-16-terminals-teleport-in-one-click) &nbsp;·&nbsp; [Themes](#four-themes-and-a-compact-edge-strip) &nbsp;·&nbsp; [Quick Start](#quick-start) &nbsp;·&nbsp; [Manual](#controls-and-state-guide)
 
 ## Metadata
 
@@ -23,11 +23,11 @@ generated: true
 | Full name | [ChinmayGit8765/relay](https://github.com/ChinmayGit8765/relay) |
 | Visibility | public |
 | Primary language | C# |
-| Size | 6.1 MB |
+| Size | 9.2 MB |
 | Licence | MIT |
 | Default branch | main |
 | Created | 2026-12-16 |
-| Last push | 2026-12-16 |
+| Last push | 2026-12-17 |
 | Stars | 0 |
 | Open issues | 0 |
 | GitHub Pages | no |
