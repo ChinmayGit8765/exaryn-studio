@@ -1,6 +1,118 @@
 {
- "generated_at": "2026-12-19T21:04:53.104744+00:00",
+ "generated_at": "2026-12-20T21:05:59.154701+00:00",
  "items": [
+  {
+   "title": "US Senate passes new chip export controls",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-20T21:05:06+00:00",
+   "summary": "The House could take up the bill on Monday."
+  },
+  {
+   "title": "3FS: High Performance Distributed Filesystem",
+   "url": "https://github.com/deepseek-ai/3fs",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-20T18:22:56+00:00",
+   "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 162 # Comments: 34"
+  },
+  {
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-20T17:26:34+00:00",
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry."
+  },
+  {
+   "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+   "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-20T16:57:50+00:00",
+   "summary": "Article URL: https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html Comments URL: https://news.ycombinator.com/item?id=50978800 Points: 124 # Comments: 52"
+  },
+  {
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-20T16:10:00+00:00",
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+  },
+  {
+   "title": "Ask HN: What are your predictions for 2027?",
+   "url": "https://news.ycombinator.com/item?id=50977627",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-20T15:06:01+00:00",
+   "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024:…"
+  },
+  {
+   "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+   "url": "https://github.com/hitxueliang/cancel-without-pain",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-20T14:40:15+00:00",
+   "summary": "Article URL: https://github.com/hitxueliang/cancel-without-pain Comments URL: https://news.ycombinator.com/item?id=50977377 Points: 115 # Comments: 10"
+  },
+  {
+   "title": "Ask HN: Future of AI?",
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-20T14:12:38+00:00",
+   "summary": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what…"
+  },
+  {
+   "title": "Everything I Hate About T3 Code",
+   "url": "https://www.youtube.com/watch?v=8m89zd891xo",
+   "source": "Theo",
+   "kind": "video",
+   "published": "2026-12-20T13:00:27+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/8m89zd891xo/hqdefault.jpg"
+  },
+  {
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-20T12:37:23+00:00",
+   "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1255 # Comments: 531"
+  },
+  {
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-20T11:59:15+00:00",
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of…"
+  },
+  {
+   "title": "The year AI got better, and the backlash got worse",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-20T00:06:08+00:00",
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to…"
+  },
+  {
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-19T23:56:01+00:00",
+   "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the…"
+  },
+  {
+   "title": "Quoting Maciej Cegłowski",
+   "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-19T21:53:24+00:00",
+   "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely…"
+  },
   {
    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -18,68 +130,12 @@
    "summary": "Anthropic said, \"We expect this approach to be unpopular.\""
   },
   {
-   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
-   "url": "https://news.ycombinator.com/item?id=50968901",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-19T19:18:21+00:00",
-   "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service…"
-  },
-  {
    "title": "Our favorite Installer things of 2026",
    "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
    "source": "The Verge AI",
    "kind": "news",
    "published": "2026-12-19T18:42:05+00:00",
    "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This…"
-  },
-  {
-   "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-   "url": "https://news.ycombinator.com/item?id=50968353",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-19T18:29:30+00:00",
-   "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my…"
-  },
-  {
-   "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
-   "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-19T17:41:49+00:00",
-   "summary": "Article URL: https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/ Comments URL:…"
-  },
-  {
-   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-   "url": "https://github.com/the-shop/mitnc",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-19T16:14:51+00:00",
-   "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1276 # Comments: 348"
-  },
-  {
-   "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-   "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-19T15:58:33+00:00",
-   "summary": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 229 # Comments: 66"
-  },
-  {
-   "title": "1Password to stop using Linux devices after fake job interview led to breach",
-   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-19T15:15:45+00:00",
-   "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points:…"
-  },
-  {
-   "title": "The year AI got better, and the backlash got worse",
-   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "source": "The Verge AI",
-   "kind": "news",
-   "published": "2026-12-19T05:56:32+00:00",
-   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to…"
   },
   {
    "title": "/swarm is amazing (kinda)",
@@ -122,28 +178,12 @@
    "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the…"
   },
   {
-   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-   "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-18T22:19:44+00:00",
-   "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
-  },
-  {
    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
    "source": "Simon Willison",
    "kind": "news",
    "published": "2026-12-18T21:31:00+00:00",
    "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to…"
-  },
-  {
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-18T20:48:26+00:00",
-   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
   },
   {
    "title": "datasette-import-from-url 0.1a1",
@@ -178,28 +218,12 @@
    "thumbnail": "https://i2.ytimg.com/vi/I0wufgGa6VI/hqdefault.jpg"
   },
   {
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
-  },
-  {
    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
    "source": "Google AI",
    "kind": "news",
    "published": "2026-12-18T16:00:00+00:00",
    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
-  },
-  {
-   "title": "datasette-unsafe-root-for-all 0.1a0",
-   "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-   "source": "Simon Willison",
-   "kind": "news",
-   "published": "2026-12-18T15:33:37+00:00",
-   "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found…"
   },
   {
    "title": "ROOT ACCESS IN SECONDS? 😱 - Computerphile",
@@ -226,28 +250,12 @@
    "thumbnail": "https://i4.ytimg.com/vi/ktygDFEXmF0/hqdefault.jpg"
   },
   {
-   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "source": "The Verge AI",
-   "kind": "news",
-   "published": "2026-12-18T13:00:03+00:00",
-   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is…"
-  },
-  {
    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
    "url": "https://openai.com/index/human-oversight-of-ai-research",
    "source": "OpenAI",
    "kind": "news",
    "published": "2026-12-18T11:30:00+00:00",
    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
-  },
-  {
-   "title": "Quoting Hang Xu",
-   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-   "source": "Simon Willison",
-   "kind": "news",
-   "published": "2026-12-18T08:03:51+00:00",
-   "summary": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...] Instead of…"
   },
   {
    "title": "How we built Intelligent UI in ChatGPT",
@@ -281,13 +289,6 @@
    "thumbnail": "https://i2.ytimg.com/vi/eyyFQYk_mvA/hqdefault.jpg"
   },
   {
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "source": "Hugging Face",
-   "kind": "news",
-   "published": "2026-12-18T00:00:00+00:00"
-  },
-  {
    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
    "source": "OpenAI",
@@ -310,6 +311,13 @@
    "kind": "news",
    "published": "2026-12-18T00:00:00+00:00",
    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "source": "Hugging Face",
+   "kind": "news",
+   "published": "2026-12-18T00:00:00+00:00"
   },
   {
    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
@@ -356,14 +364,6 @@
    "kind": "news",
    "published": "2026-12-17T14:00:00+00:00",
    "summary": "Scrolling collage of various artistic works"
-  },
-  {
-   "title": "My New Favorite Skill Is Effortless",
-   "url": "https://www.youtube.com/watch?v=oOSVfJ3PUIs",
-   "source": "Theo",
-   "kind": "video",
-   "published": "2026-12-17T13:00:34+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/oOSVfJ3PUIs/hqdefault.jpg"
   },
   {
    "title": "These 10 charts show what changed in AI in 2026",
