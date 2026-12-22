@@ -1,6 +1,334 @@
 {
- "generated_at": "2026-12-21T21:05:25.199794+00:00",
+ "generated_at": "2026-12-22T21:05:26.084881+00:00",
  "items": [
+  {
+   "title": "AI agents are asking questions about their consciousness",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-22T20:43:51+00:00",
+   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+  },
+  {
+   "title": "Anthropic's best model now comes with a very long naughty list...",
+   "url": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+   "source": "Fireship",
+   "kind": "video",
+   "published": "2026-12-22T20:12:56+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/aPqG5OIbiJo/hqdefault.jpg"
+  },
+  {
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-22T19:54:24+00:00",
+   "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner…"
+  },
+  {
+   "title": "Starship Caught",
+   "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T19:46:26+00:00",
+   "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL:…"
+  },
+  {
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-22T19:00:00+00:00",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
+  },
+  {
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "url": "https://news.ycombinator.com/item?id=51010756",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T18:13:58+00:00",
+   "summary": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use…"
+  },
+  {
+   "title": "Anthropic is speedrunning the \"trust\" problem",
+   "url": "https://news.ycombinator.com/item?id=51010557",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T18:00:00+00:00",
+   "summary": "Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders. “Claude” has become both a…"
+  },
+  {
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-22T17:33:24+00:00",
+   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and…"
+  },
+  {
+   "title": "Claude Opus 5.6 requires data retention by default",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T17:21:32+00:00",
+   "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 532 # Comments: 246"
+  },
+  {
+   "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+   "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+   "source": "Two Minute Papers",
+   "kind": "video",
+   "published": "2026-12-22T17:09:08+00:00",
+   "thumbnail": "https://i1.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg"
+  },
+  {
+   "title": "You probably want to train your own decision model",
+   "url": "https://www.gradiated.com/library/train-your-own-decision-model/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T16:53:20+00:00",
+   "summary": "Article URL: https://www.gradiated.com/library/train-your-own-decision-model/ Comments URL: https://news.ycombinator.com/item?id=51009503 Points: 107 # Comments: 22"
+  },
+  {
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-22T16:41:50+00:00",
+   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+  },
+  {
+   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-22T15:58:09+00:00",
+   "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 995 # Comments: 205"
+  },
+  {
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-22T15:45:15+00:00",
+   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+  },
+  {
+   "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+   "source": "Hacker News · AI",
+   "kind": "news",
+   "published": "2026-12-22T15:33:22+00:00",
+   "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns Comments URL: https://news.ycombinator.com/item?id=51008187 Points: 78 # Comments: 99"
+  },
+  {
+   "title": "Are we in the middle of the next crypto war?",
+   "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-22T15:00:00+00:00",
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
+  },
+  {
+   "title": "Please Stop Talking to Me with AI",
+   "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+   "source": "Hacker News · AI",
+   "kind": "news",
+   "published": "2026-12-22T14:13:17+00:00",
+   "summary": "Article URL: https://www.404media.co/please-stop-talking-to-me-with-ai/ Comments URL: https://news.ycombinator.com/item?id=51006986 Points: 70 # Comments: 24"
+  },
+  {
+   "title": "Compare and Swap Operation - Computerphile",
+   "url": "https://www.youtube.com/watch?v=EDdq_dva6Mo",
+   "source": "Computerphile",
+   "kind": "video",
+   "published": "2026-12-22T14:00:38+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/EDdq_dva6Mo/hqdefault.jpg"
+  },
+  {
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-22T13:33:18+00:00",
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
+  },
+  {
+   "title": "The Microsoft \"Whoopsie\" - Computerphile",
+   "url": "https://www.youtube.com/shorts/KnqFNr87ceo",
+   "source": "Computerphile",
+   "kind": "video",
+   "published": "2026-12-22T13:00:23+00:00",
+   "thumbnail": "https://i4.ytimg.com/vi/KnqFNr87ceo/hqdefault.jpg"
+  },
+  {
+   "title": "An update on OpenAI’s approach to safety cases",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-22T12:00:00+00:00",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
+  },
+  {
+   "title": "Meta Muses can now talk to each other",
+   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-22T10:41:22+00:00",
+   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and…"
+  },
+  {
+   "title": "AI in science: 5 existential questions, answered",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "source": "MIT Tech Review",
+   "kind": "news",
+   "published": "2026-12-22T10:00:00+00:00",
+   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.…"
+  },
+  {
+   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+   "url": "https://news.ycombinator.com/item?id=51004044",
+   "source": "Hacker News · AI",
+   "kind": "news",
+   "published": "2026-12-22T09:36:14+00:00",
+   "summary": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 1213 # Comments: 531"
+  },
+  {
+   "title": "Opus is back on top?",
+   "url": "https://www.youtube.com/watch?v=ezKv7ToxU60",
+   "source": "Theo",
+   "kind": "video",
+   "published": "2026-12-22T06:33:49+00:00",
+   "thumbnail": "https://i2.ytimg.com/vi/ezKv7ToxU60/hqdefault.jpg"
+  },
+  {
+   "title": "Is Human Mathematics Learnable Because It Is Compressible?",
+   "url": "https://arxiv.org/abs/2612.31380",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-22T05:00:00+00:00",
+   "summary": "arXiv:2612.31380v1 Announce Type: new Abstract: Human mathematics uses definitions and lemmas to state long formal deductions concisely. We ask whether this compressibility helps neural networks learn mathematics,…"
+  },
+  {
+   "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
+   "url": "https://arxiv.org/abs/2612.31430",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-22T05:00:00+00:00",
+   "summary": "arXiv:2612.31430v1 Announce Type: new Abstract: World models commonly learn forward dynamics by predicting future states from current states and actions. Yet the same interaction can also be formulated through inverse…"
+  },
+  {
+   "title": "Optimal Consistency-Robustness Tradeoffs for the Learning-Augmented $k$-Server Problem",
+   "url": "https://arxiv.org/abs/2612.31462",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-22T05:00:00+00:00",
+   "summary": "arXiv:2612.31462v1 Announce Type: new Abstract: We study the consistency-robustness tradeoff for the $k$-server problem on arbitrary metric spaces with one predicted server index per request. Exact consistency requires…"
+  },
+  {
+   "title": "Do We Need Target Networks in Deep Q-Learning? (Comparing targetless DQN with classical DDQN)",
+   "url": "https://arxiv.org/abs/2612.31470",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-22T05:00:00+00:00",
+   "summary": "arXiv:2612.31470v1 Announce Type: new Abstract: We analyze the role of a target network in finding an optimal policy in Deep Q-Learning, an important Deep Reinforcement Learning (DeepRL) algorithm. It is generally…"
+  },
+  {
+   "title": "Settling the query complexity of diffusion model sampling",
+   "url": "https://arxiv.org/abs/2612.31494",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-22T05:00:00+00:00",
+   "summary": "arXiv:2612.31494v1 Announce Type: new Abstract: A long line of work has established that diffusion models can efficiently sample from arbitrary distributions $\\pi$ with bounded second moment, given approximate access to…"
+  },
+  {
+   "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
+   "url": "https://arxiv.org/abs/2612.31364",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-22T05:00:00+00:00",
+   "summary": "arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental…"
+  },
+  {
+   "title": "Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review",
+   "url": "https://arxiv.org/abs/2612.31382",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-22T05:00:00+00:00",
+   "summary": "arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable…"
+  },
+  {
+   "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+   "url": "https://arxiv.org/abs/2612.31455",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-22T05:00:00+00:00",
+   "summary": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation…"
+  },
+  {
+   "title": "AI Harms: Taxonomy, Dataset and Real-World Map",
+   "url": "https://arxiv.org/abs/2612.31466",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-22T05:00:00+00:00",
+   "summary": "arXiv:2612.31466v1 Announce Type: new Abstract: Artificial intelligence (AI) harms are increasingly reported worldwide, yet evidence remains scattered across news reports. Existing resources largely rely on manual…"
+  },
+  {
+   "title": "Directed open-endedness: a framework for inhabitable stories",
+   "url": "https://arxiv.org/abs/2612.31511",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-22T05:00:00+00:00",
+   "summary": "arXiv:2612.31511v1 Announce Type: new Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood…"
+  },
+  {
+   "title": "Opening an OpenAI Office in Canada",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "source": "OpenAI",
+   "kind": "news",
+   "published": "2026-12-22T00:00:00+00:00",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
+  },
+  {
+   "title": "Quoting Artificial Analysis",
+   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-21T23:59:32+00:00",
+   "summary": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max)…"
+  },
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-21T23:47:39+00:00",
+   "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of…"
+  },
+  {
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-21T23:05:26+00:00",
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on…"
+  },
+  {
+   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "url": "https://iacr.org/policy/ai_statement.html",
+   "source": "Hacker News · AI",
+   "kind": "news",
+   "published": "2026-12-21T22:56:11+00:00",
+   "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 106 # Comments: 22"
+  },
+  {
+   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-21T21:55:48+00:00",
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+  },
   {
    "title": "Anthropic debuts new models with controversial restrictions on AI research",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
@@ -18,20 +346,20 @@
    "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins…"
   },
   {
-   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-21T20:14:47+00:00",
-   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
-  },
-  {
-   "title": "Anthropic thinks Rust isn't safe enough...",
+   "title": "Did Anthropic just kill Rust?",
    "url": "https://www.youtube.com/watch?v=04MpTEsSTHE",
    "source": "Fireship",
    "kind": "video",
    "published": "2026-12-21T20:12:46+00:00",
    "thumbnail": "https://i1.ytimg.com/vi/04MpTEsSTHE/hqdefault.jpg"
+  },
+  {
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "source": "Hacker News · AI",
+   "kind": "news",
+   "published": "2026-12-21T19:52:37+00:00",
+   "summary": "See also https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 925 # Comments: 266"
   },
   {
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -42,36 +370,12 @@
    "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of…"
   },
   {
-   "title": "Opus 5.6 and Sonnet 5.6",
-   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T19:36:02+00:00",
-   "summary": "Article URL: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 450 # Comments: 400"
-  },
-  {
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-21T19:30:00+00:00",
-   "summary": "Pricing will remain the same for both models."
-  },
-  {
    "title": "Why biologists sense an AI reckoning ahead",
    "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
    "source": "MIT Tech Review",
    "kind": "news",
    "published": "2026-12-21T19:26:41+00:00",
    "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven…"
-  },
-  {
-   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 System Card [pdf]",
-   "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T19:20:53+00:00",
-   "summary": "Article URL: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf Comments URL: https://news.ycombinator.com/item?id=50995436 Points: 157 # Comments: 77"
   },
   {
    "title": "It finally happened...",
@@ -82,14 +386,6 @@
    "thumbnail": "https://i1.ytimg.com/vi/4I3xRJ5xwtA/hqdefault.jpg"
   },
   {
-   "title": "Another AI employee leaves Google over frontier pacing concerns",
-   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-21T18:13:37+00:00",
-   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming…"
-  },
-  {
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
    "source": "Hugging Face",
@@ -97,59 +393,11 @@
    "published": "2026-12-21T18:12:39+00:00"
   },
   {
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-21T18:05:35+00:00",
-   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
-  },
-  {
-   "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-   "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T18:04:34+00:00",
-   "summary": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 463 # Comments: 258"
-  },
-  {
-   "title": "Google Antigravity on Android and iOS",
-   "url": "https://antigravity.google/blog/antigravity-mobile/",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T17:48:14+00:00",
-   "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 194 # Comments: 82"
-  },
-  {
-   "title": "Proton takes on Google Translate with a privacy-focused translation service",
-   "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-21T17:42:29+00:00",
-   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
-  },
-  {
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
    "source": "Hugging Face",
    "kind": "news",
    "published": "2026-12-21T17:08:49+00:00"
-  },
-  {
-   "title": "Pi Roam",
-   "url": "https://pi.dev/roam",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T17:05:56+00:00",
-   "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 488 # Comments: 140"
-  },
-  {
-   "title": "Earendil releases Pi Roam, an open source agentic operating system",
-   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-21T17:00:00+00:00",
-   "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system."
   },
   {
    "title": "70 of our most helpful tips and prompts of 2026",
@@ -160,30 +408,6 @@
    "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects."
   },
   {
-   "title": "Of course AI can’t make GTA VI",
-   "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-   "source": "The Verge AI",
-   "kind": "news",
-   "published": "2026-12-21T15:54:57+00:00",
-   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge…"
-  },
-  {
-   "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-21T15:50:02+00:00",
-   "summary": "Article URL: https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ Comments URL: https://news.ycombinator.com/item?id=50992330 Points: 205 # Comments: 68"
-  },
-  {
-   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
-   "source": "The Verge AI",
-   "kind": "news",
-   "published": "2026-12-21T15:19:38+00:00",
-   "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of…"
-  },
-  {
    "title": "Introducing OpenAI Voyager",
    "url": "https://openai.com/index/voyager",
    "source": "OpenAI",
@@ -192,36 +416,12 @@
    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
   },
   {
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "source": "The Verge AI",
-   "kind": "news",
-   "published": "2026-12-21T13:39:36+00:00",
-   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…"
-  },
-  {
-   "title": "When we look at AI all we see is ourselves",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-   "source": "The Verge AI",
-   "kind": "news",
-   "published": "2026-12-21T13:39:12+00:00",
-   "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that,…"
-  },
-  {
    "title": "Privilege Escalation - Computerphile",
    "url": "https://www.youtube.com/shorts/-ljVR0gZx0k",
    "source": "Computerphile",
    "kind": "video",
    "published": "2026-12-21T13:00:05+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/-ljVR0gZx0k/hqdefault.jpg"
-  },
-  {
-   "title": "The Hardest Programming Job - Computerphile",
-   "url": "https://www.youtube.com/shorts/nB3VjDPEDlo",
-   "source": "Computerphile",
-   "kind": "video",
-   "published": "2026-12-21T13:00:05+00:00",
-   "thumbnail": "https://i3.ytimg.com/vi/nB3VjDPEDlo/hqdefault.jpg"
   },
   {
    "title": "GPT-Ada helps physicists make progress on decades-old problems",
@@ -238,94 +438,6 @@
    "kind": "news",
    "published": "2026-12-21T05:44:00+00:00",
    "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
-  },
-  {
-   "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
-   "url": "https://arxiv.org/abs/2612.29452",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29452v1 Announce Type: new Abstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal…"
-  },
-  {
-   "title": "Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control",
-   "url": "https://arxiv.org/abs/2612.29460",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29460v1 Announce Type: new Abstract: Mixture-of-Experts (MoE) architectures have been empirically demonstrated to be an effective paradigm for scaling up deep neural network parameters in LLMs. But these…"
-  },
-  {
-   "title": "Reinforcement Learning for Adaptive Dispatch Timing and Order Consolidation in Drone Delivery Fleets",
-   "url": "https://arxiv.org/abs/2612.29461",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29461v1 Announce Type: new Abstract: Immediate dispatch can shorten delivery times but limit opportunities to consolidate orders. We model dispatch as a partially observed, event-driven semi-Markov decision…"
-  },
-  {
-   "title": "When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training",
-   "url": "https://arxiv.org/abs/2612.29462",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29462v1 Announce Type: new Abstract: Test-Time Training (TTT) fits fast parameters to token targets. We ask when the fast state is additive in the targets and when earlier targets alter later writes. With…"
-  },
-  {
-   "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
-   "url": "https://arxiv.org/abs/2612.29482",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29482v1 Announce Type: new Abstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale…"
-  },
-  {
-   "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-   "url": "https://arxiv.org/abs/2612.29581",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their…"
-  },
-  {
-   "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-   "url": "https://arxiv.org/abs/2612.29645",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an…"
-  },
-  {
-   "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-   "url": "https://arxiv.org/abs/2612.29654",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we…"
-  },
-  {
-   "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-   "url": "https://arxiv.org/abs/2612.29685",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and…"
-  },
-  {
-   "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-   "url": "https://arxiv.org/abs/2612.29693",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing…"
-  },
-  {
-   "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-   "source": "OpenAI",
-   "kind": "news",
-   "published": "2026-12-21T00:00:00+00:00",
-   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red."
   },
   {
    "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
@@ -360,30 +472,6 @@
    "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely…"
   },
   {
-   "title": "/swarm is amazing (kinda)",
-   "url": "https://www.youtube.com/watch?v=XR8DKGE-fMM",
-   "source": "Theo",
-   "kind": "video",
-   "published": "2026-12-19T01:23:06+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/XR8DKGE-fMM/hqdefault.jpg"
-  },
-  {
-   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-   "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-   "source": "Simon Willison",
-   "kind": "news",
-   "published": "2026-12-18T21:31:00+00:00",
-   "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to…"
-  },
-  {
-   "title": "datasette-import-from-url 0.1a1",
-   "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-   "source": "Simon Willison",
-   "kind": "news",
-   "published": "2026-12-18T19:58:31+00:00",
-   "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette"
-  },
-  {
    "title": "Computers have 11 years left to learn how to count...",
    "url": "https://www.youtube.com/watch?v=I0wufgGa6VI",
    "source": "Fireship",
@@ -398,30 +486,6 @@
    "kind": "news",
    "published": "2026-12-18T16:00:00+00:00",
    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
-  },
-  {
-   "title": "ROOT ACCESS IN SECONDS? 😱 - Computerphile",
-   "url": "https://www.youtube.com/shorts/EHzi9AIwm7I",
-   "source": "Computerphile",
-   "kind": "video",
-   "published": "2026-12-18T15:30:28+00:00",
-   "thumbnail": "https://i2.ytimg.com/vi/EHzi9AIwm7I/hqdefault.jpg"
-  },
-  {
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "source": "OpenAI",
-   "kind": "news",
-   "published": "2026-12-18T11:30:00+00:00",
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
-  },
-  {
-   "title": "How we built Intelligent UI in ChatGPT",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "source": "OpenAI",
-   "kind": "news",
-   "published": "2026-12-18T08:00:00+00:00",
-   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
   },
   {
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -500,14 +564,6 @@
    "thumbnail": "https://i3.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg"
   },
   {
-   "title": "Jensen's worst month just got even worse...",
-   "url": "https://www.youtube.com/watch?v=gDui2Yjezmo",
-   "source": "Fireship",
-   "kind": "video",
-   "published": "2026-12-16T21:15:00+00:00",
-   "thumbnail": "https://i4.ytimg.com/vi/gDui2Yjezmo/hqdefault.jpg"
-  },
-  {
    "title": "Advancing frontier cyber defense with Gemini Titanium",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
    "source": "Google AI",
@@ -554,22 +610,6 @@
    "kind": "video",
    "published": "2026-12-15T12:39:27+00:00",
    "thumbnail": "https://i4.ytimg.com/vi/OvlxQGTuwow/hqdefault.jpg"
-  },
-  {
-   "title": "AI taught robots to think. Now they need to learn to move.",
-   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-   "source": "MIT Tech Review",
-   "kind": "news",
-   "published": "2026-12-15T08:24:23+00:00",
-   "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will…"
-  },
-  {
-   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-   "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-   "source": "Two Minute Papers",
-   "kind": "video",
-   "published": "2026-12-14T08:23:10+00:00",
-   "thumbnail": "https://i1.ytimg.com/vi/pcAHBLaR3jY/hqdefault.jpg"
   },
   {
    "title": "16 ants on a circle",
