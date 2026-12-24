@@ -3,7 +3,7 @@ title: exaryn-studio
 type: repo
 tags: [repo, public]
 language: JavaScript
-pushed: 2026-12-22
+pushed: 2026-12-23
 generated: true
 ---
 
@@ -29,7 +29,7 @@ Project note: [[Exaryn Studio]]
 | Licence | none declared |
 | Default branch | main |
 | Created | 2026-08-17 |
-| Last push | 2026-12-22 |
+| Last push | 2026-12-23 |
 | Stars | 0 |
 | Open issues | 2 |
 | GitHub Pages | yes |

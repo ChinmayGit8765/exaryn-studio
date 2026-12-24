@@ -1,9 +1,9 @@
 ---
 title: relay
 type: repo
-tags: [repo, public]
+tags: [repo, public, ai-agents, antigravity, claude-code, codex, developer-tools, gemini-cli]
 language: C#
-pushed: 2026-12-17
+pushed: 2026-12-24
 generated: true
 ---
 
@@ -12,9 +12,9 @@ generated: true
 
 # relay
 
-*A Path of Exile–style Windows desktop widget that shows which Claude Code or Codex session needs you, and jumps to it in one click.*
+*A small Windows panel that shows which Claude Code, Codex, Antigravity, Gemini CLI or Grok CLI session needs you, and takes you to it in one click.*
 
-> [Download](https://github.com/ChinmayGit8765/relay/releases/latest) &nbsp;·&nbsp; [Reels Workflow](#scroll-reels-let-relay-hold-the-watch) &nbsp;·&nbsp; [Multi-Terminal Teleport](#drowning-in-16-terminals-teleport-in-one-click) &nbsp;·&nbsp; [Themes](#four-themes-and-a-compact-edge-strip) &nbsp;·&nbsp; [Quick Start](#quick-start) &nbsp;·&nbsp; [Manual](#controls-and-state-guide)
+> A small Windows panel that shows which AI coding sessions need you: Claude Code, Codex, Antigravity, Gemini CLI and Grok CLI.
 
 ## Metadata
 
@@ -23,13 +23,13 @@ generated: true
 | Full name | [ChinmayGit8765/relay](https://github.com/ChinmayGit8765/relay) |
 | Visibility | public |
 | Primary language | C# |
-| Size | 9.2 MB |
+| Size | 9.5 MB |
 | Licence | MIT |
 | Default branch | main |
 | Created | 2026-12-16 |
-| Last push | 2026-12-17 |
+| Last push | 2026-12-24 |
 | Stars | 0 |
-| Open issues | 0 |
+| Open issues | 2 |
 | GitHub Pages | no |
 | Archived | no |
 
@@ -37,9 +37,13 @@ generated: true
 
 | Language | Share |
 | --- | --- |
-| C# | 97.0% |
-| PowerShell | 2.7% |
+| C# | 97.4% |
+| PowerShell | 2.3% |
 | Batchfile | 0.3% |
+
+## Topics
+
+`ai-agents` `antigravity` `claude-code` `codex` `developer-tools` `gemini-cli` `grok` `productivity` `windows`
 
 ## Related
 

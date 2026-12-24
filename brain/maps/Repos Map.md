@@ -16,11 +16,11 @@ Public repositories on the account — 28 of them, including experiments that we
 
 | Repo | Language | Last push | Size | Project |
 | --- | --- | --- | --- | --- |
-| [[collingwood-fan-suite]] | CSS | 2026-12-23 | 1.5 MB | [[Side by Side]] |
-| [[quantflex-site]] | JavaScript | 2026-12-23 | 2.2 MB | [[QuantFlex]] |
-| [[one-piece-guess-game]] | JavaScript | 2026-12-22 | 1.4 MB | [[One Piece Guess]] |
-| [[exaryn-studio]] | JavaScript | 2026-12-22 | 5.7 MB | [[Exaryn Studio]] |
-| [[relay]] | C# | 2026-12-17 | 9.2 MB | — |
+| [[collingwood-fan-suite]] | CSS | 2026-12-24 | 1.5 MB | [[Side by Side]] |
+| [[quantflex-site]] | JavaScript | 2026-12-24 | 2.2 MB | [[QuantFlex]] |
+| [[relay]] | C# | 2026-12-24 | 9.5 MB | — |
+| [[one-piece-guess-game]] | JavaScript | 2026-12-23 | 1.4 MB | [[One Piece Guess]] |
+| [[exaryn-studio]] | JavaScript | 2026-12-23 | 5.7 MB | [[Exaryn Studio]] |
 | [[receipt-tax]] | Python | 2026-11-18 | 2.7 MB | — |
 | [[lucidbench]] | Go | 2026-10-13 | 3.7 MB | — |
 | [[quantflex]] | — | 2026-09-22 | 464 KB | [[QuantFlex]] |
