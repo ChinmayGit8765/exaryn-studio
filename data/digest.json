@@ -1,6 +1,174 @@
 {
- "generated_at": "2026-12-24T21:05:17.845158+00:00",
+ "generated_at": "2026-12-25T21:05:39.465207+00:00",
  "items": [
+  {
+   "title": "Freenet 1.0",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T18:01:56+00:00",
+   "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 315 # Comments: 94"
+  },
+  {
+   "title": "Ask HN: Christmas HN Edition?",
+   "url": "https://news.ycombinator.com/item?id=51050983",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T16:21:43+00:00",
+   "summary": "I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things. Comments URL:…"
+  },
+  {
+   "title": "Inference Cooperative",
+   "url": "https://docs.inference.coop/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T15:49:54+00:00",
+   "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 203 # Comments: 81"
+  },
+  {
+   "title": "Pelican brass band Christmas carols",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-25T15:45:33+00:00",
+   "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the…"
+  },
+  {
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "url": "https://news.ycombinator.com/item?id=51050528",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T15:34:21+00:00",
+   "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says:…"
+  },
+  {
+   "title": "Found a backdoor on my NixOS laptop",
+   "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T14:59:10+00:00",
+   "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 437 # Comments: 332"
+  },
+  {
+   "title": "Coinbase Hack – $80M+ Stolen",
+   "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "source": "Hacker News",
+   "kind": "news",
+   "published": "2026-12-25T14:24:43+00:00",
+   "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 236 # Comments: 64"
+  },
+  {
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "source": "The Verge AI",
+   "kind": "news",
+   "published": "2026-12-25T13:19:01+00:00",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post…"
+  },
+  {
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-25T11:31:54+00:00",
+   "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit…"
+  },
+  {
+   "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+   "url": "https://arxiv.org/abs/2612.39780",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested…"
+  },
+  {
+   "title": "Safe Automated Research",
+   "url": "https://arxiv.org/abs/2612.39815",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis…"
+  },
+  {
+   "title": "Design and Analysis of Nano Medical Foundation Models",
+   "url": "https://arxiv.org/abs/2612.39824",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question…"
+  },
+  {
+   "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+   "url": "https://arxiv.org/abs/2612.39826",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging…"
+  },
+  {
+   "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+   "url": "https://arxiv.org/abs/2612.39836",
+   "source": "arXiv cs.AI",
+   "kind": "paper",
+   "published": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected,…"
+  },
+  {
+   "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+   "url": "https://arxiv.org/abs/2612.39772",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.39772v1 Announce Type: new Abstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of…"
+  },
+  {
+   "title": "Neural Fiber Operators: Learning on Antipodally Symmetric Spherical Fiber Functions",
+   "url": "https://arxiv.org/abs/2612.39812",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.39812v1 Announce Type: new Abstract: Diffusion MRI (dMRI) is a critical non-invasive technique for characterizing white matter integrity. Predicting high angular resolution fiber orientation distribution…"
+  },
+  {
+   "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
+   "url": "https://arxiv.org/abs/2612.39832",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial…"
+  },
+  {
+   "title": "Quantized Tensor-Train Compressed Neural Operators for 3D Extended-Magnetohydrodynamics Simulation",
+   "url": "https://arxiv.org/abs/2612.39875",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.39875v1 Announce Type: new Abstract: The sparsified time-dependent Fourier neural operator (STFNO) learns the time evolution of coupled multi-field systems of partial differential equations, such as the…"
+  },
+  {
+   "title": "Learning with Erasures",
+   "url": "https://arxiv.org/abs/2612.39885",
+   "source": "arXiv cs.LG",
+   "kind": "paper",
+   "published": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.39885v1 Announce Type: new Abstract: We study learning with erasures, where each training sample reveals its label and a random subset of its input coordinates. Each coordinate is retained independently with…"
+  },
+  {
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "source": "Simon Willison",
+   "kind": "news",
+   "published": "2026-12-24T22:58:15+00:00",
+   "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's…"
+  },
+  {
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "source": "TechCrunch AI",
+   "kind": "news",
+   "published": "2026-12-24T22:32:42+00:00",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+  },
   {
    "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
    "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
@@ -10,15 +178,7 @@
    "thumbnail": "https://i1.ytimg.com/vi/0m_ksWy_J9c/hqdefault.jpg"
   },
   {
-   "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-   "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-24T17:05:01+00:00",
-   "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 122 # Comments: 49"
-  },
-  {
-   "title": "Use your tokens before it's too late",
+   "title": "If you have a Claude sub, watch this",
    "url": "https://www.youtube.com/watch?v=vndWIXZtD1A",
    "source": "Theo",
    "kind": "video",
@@ -50,22 +210,6 @@
    "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
   },
   {
-   "title": "Tell HN: Merry Christmas",
-   "url": "https://news.ycombinator.com/item?id=51039205",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-24T15:58:26+00:00",
-   "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)…"
-  },
-  {
-   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-24T15:42:51+00:00",
-   "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 322 # Comments: 146"
-  },
-  {
    "title": "Popular to-do app Things now works with ChatGPT and Claude",
    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
    "source": "TechCrunch AI",
@@ -82,30 +226,6 @@
    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that…"
   },
   {
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-24T11:33:09+00:00",
-   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 963 # Comments: 585"
-  },
-  {
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-24T11:23:22+00:00",
-   "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 500 # Comments: 932"
-  },
-  {
-   "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
-   "url": "https://mackgrenfell.com/berlin-wall",
-   "source": "Hacker News",
-   "kind": "news",
-   "published": "2026-12-24T11:07:04+00:00",
-   "summary": "Article URL: https://mackgrenfell.com/berlin-wall Comments URL: https://news.ycombinator.com/item?id=51035998 Points: 165 # Comments: 76"
-  },
-  {
    "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
    "source": "The Verge AI",
@@ -120,86 +240,6 @@
    "kind": "news",
    "published": "2026-12-24T10:00:00+00:00",
    "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software…"
-  },
-  {
-   "title": "(Why) Are AI Models Dishonest?",
-   "url": "https://arxiv.org/abs/2612.37768",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training…"
-  },
-  {
-   "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
-   "url": "https://arxiv.org/abs/2612.37838",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving…"
-  },
-  {
-   "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
-   "url": "https://arxiv.org/abs/2612.37840",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used…"
-  },
-  {
-   "title": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
-   "url": "https://arxiv.org/abs/2612.37875",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.37875v1 Announce Type: new Abstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question…"
-  },
-  {
-   "title": "Rethinking Abstraction in AI",
-   "url": "https://arxiv.org/abs/2612.37879",
-   "source": "arXiv cs.AI",
-   "kind": "paper",
-   "published": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.37879v1 Announce Type: new Abstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's…"
-  },
-  {
-   "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
-   "url": "https://arxiv.org/abs/2612.37772",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.37772v1 Announce Type: new Abstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state.…"
-  },
-  {
-   "title": "When Decodable Grid States Fail to Compose",
-   "url": "https://arxiv.org/abs/2612.37803",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.37803v1 Announce Type: new Abstract: Can a model compute the right intermediate result and still fail to use it? Models often struggle to combine operations they have learned individually. We investigate…"
-  },
-  {
-   "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
-   "url": "https://arxiv.org/abs/2612.37828",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.37828v1 Announce Type: new Abstract: When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows. It is tempting to conclude that the algorithms coordinate by…"
-  },
-  {
-   "title": "Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design",
-   "url": "https://arxiv.org/abs/2612.37870",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.37870v1 Announce Type: new Abstract: Bayesian optimization (BO) uses surrogate models to reduce the number of expensive evaluations in engineering design. These problems combine continuous geometry with…"
-  },
-  {
-   "title": "Neural Cellular Automata for Combinatorial Optimization",
-   "url": "https://arxiv.org/abs/2612.37874",
-   "source": "arXiv cs.LG",
-   "kind": "paper",
-   "published": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.37874v1 Announce Type: new Abstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local…"
   },
   {
    "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -258,22 +298,6 @@
    "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had…"
   },
   {
-   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-   "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-   "source": "TechCrunch AI",
-   "kind": "news",
-   "published": "2026-12-23T16:43:29+00:00",
-   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses."
-  },
-  {
-   "title": "This $99 phone has a vibe-codable OS",
-   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-   "source": "The Verge AI",
-   "kind": "news",
-   "published": "2026-12-23T16:42:13+00:00",
-   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to…"
-  },
-  {
    "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
    "source": "The Verge AI",
@@ -312,30 +336,6 @@
    "kind": "news",
    "published": "2026-12-22T23:58:27+00:00",
    "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow…"
-  },
-  {
-   "title": "datasette-export-database 0.3a3",
-   "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-   "source": "Simon Willison",
-   "kind": "news",
-   "published": "2026-12-22T23:57:20+00:00",
-   "summary": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another…"
-  },
-  {
-   "title": "llm-anthropic 0.32",
-   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-   "source": "Simon Willison",
-   "kind": "news",
-   "published": "2026-12-22T23:53:09+00:00",
-   "summary": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude"
-  },
-  {
-   "title": "asgi-gzip 0.4",
-   "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-   "source": "Simon Willison",
-   "kind": "news",
-   "published": "2026-12-22T23:49:26+00:00",
-   "summary": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent…"
   },
   {
    "title": "Anthropic's best model now comes with a very long naughty list...",
@@ -478,21 +478,6 @@
    "kind": "video",
    "published": "2026-12-18T17:06:49+00:00",
    "thumbnail": "https://i2.ytimg.com/vi/I0wufgGa6VI/hqdefault.jpg"
-  },
-  {
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "source": "Google AI",
-   "kind": "news",
-   "published": "2026-12-18T16:00:00+00:00",
-   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4."
-  },
-  {
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "source": "Hugging Face",
-   "kind": "news",
-   "published": "2026-12-18T00:00:00+00:00"
   },
   {
    "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
